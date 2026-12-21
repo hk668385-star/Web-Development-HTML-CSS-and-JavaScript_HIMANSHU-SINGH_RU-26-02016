@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background: #eef4fb; color: #1d2b3a; margin: 20px; }
+h1 { text-align: center; color: #0b4f8a; }
+main { display: flex; gap: 20px; justify-content: center; }
+section { width: 30%; background: white; border: 2px solid #0b4f8a; margin: 5px; padding: 15px; }
+section:hover { background: #fff5cc; }
+a:hover { color: #c0392b; }
+
+/* Mobile screens: stack the sections */
+@media (max-width: 600px) {
+  main { flex-direction: column; }
+  section { width: auto; }
+}

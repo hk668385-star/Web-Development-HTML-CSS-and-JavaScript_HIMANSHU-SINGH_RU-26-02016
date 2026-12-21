@@ -3,8 +3,9 @@
 Course: Web Development: HTML, CSS, and JavaScript (RU-100-01-00002-V2)
 Rungta International Skills University, Bhilai
 
-**Name:** HIMANSHU SINGH
-**ERP-ID:**RU-26-02016
+Name:HIMANSHU SINGH
+
+ERP-ID:RU-26-02016
 
 ## Practicals
 

@@ -5,7 +5,7 @@ Rungta International Skills University, Bhilai
 
 Name:HIMANSHU SINGH
 
-ERP-ID:RU-26-02016
+ERP-ID: RU-26-02016
 
 ## Practicals
 
